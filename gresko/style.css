@@ -7,6 +7,8 @@
 nav {
     display: flex;
     justify-content: space-around;
+    width: 100%;
+    margin-left: 0;
 }
 nav a {
     text-align: center;
@@ -119,6 +121,7 @@ body {
     font-size: 15px;
     padding: 0;
     margin: 0;
+    overflow-x: hidden;
 }
 .img-card {
     border: 4px solid black;
@@ -135,6 +138,7 @@ footer {
     display: flex;
     justify-content: space-around;
     align-items: center;
+    width: 100%;
 }
 .home_display{
     display: flex;
@@ -144,7 +148,7 @@ footer {
     width: 90%;
     max-width: 1100px;
     margin: 0 auto 35px;
-    align-items: flex-start;
+    align-items: stretch;
     text-align: center;
 }
 .home_display section {
@@ -164,6 +168,12 @@ footer {
     height: 400px;
     object-fit: cover;
     box-sizing: border-box;
+}
+.sword {
+    border: 4px solid black;
+    border-radius: 20px;
+    background: #f4f6fa;
+    padding: 20px 20px 30px;
 }
 .sword h1 {
     font-family: "Cinzel", serif;
