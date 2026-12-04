@@ -92,7 +92,7 @@ nav a:hover {
 .fantasy h1 a, .anime h1 a {
      color: #6A2DBA;
      text-decoration: none;
-     font-family: "Cinzel";
+     font-family: "Cinzel", sans-serif;
 }
 .fantasy h1 a:hover, .anime h1 a:hover {
     background-color: transparent;
