@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+#content {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+}
+nav a {
+    text-align: center;
+    color: #A7B0C0;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: "Cinzel", serif;
+    padding: 35px;
+}
+nav a:hover {
+    background-color: transparent;
+    color: #00B5D8;
+}
+.logo {
+    width: 100px;
+}
+#wos_logo {
+    padding-top: 5px;
+    justify-self: center;
+    align-self: center;
+}
+#hero-box {
+    border: 4px solid black;
+    width: 95%;
+    height: 600px;
+    margin:  0 auto;
+    margin-top: 35px;
+}
+#hero-img {
+    width: 100%;
+    height: 100%;
+}
+#hero-msg h1{
+    text-align: center;
+    font-size: 60px;
+    font-family: "Cinzel", serif;
+    color: #0B1F3B;
+    margin: 50px;
+}
+.secondary {
+    text-align: center;
+}
+.intro {
+    border: 4px solid black;
+    width: 80%;
+    margin:  35px auto;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    padding: 20px 30px;
+    box-sizing: border-box;
+    font-size: 13px;
+    background: #f4f6fa;
+}
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 80%;
+    margin: 0 auto 35px
+}
+.fantasy {
+    grid-column: 1/2;
+    border: 4px solid black;
+    border-radius: 20px;
+    background: #f4f6fa;
+    padding: 20px 20px 30px;
+}
+.anime {
+    grid-column: 2/3;
+    border: 4px solid black;
+    border-radius: 20px;
+    background: #f4f6fa;
+    padding: 20px 20px 30px;
+}
+.fantasy h1, .anime h1 {
+    color: #061826;
+    text-decoration: none;
+    font-size: px;
+    padding: 15px 30px;
+    margin-top: 50px;
+    border-radius: 20px;
+}
+.fantasy h1 a, .anime h1 a {
+     color: #6A2DBA;
+     text-decoration: none;
+     font-family: "Cinzel";
+}
+.fantasy h1 a:hover, .anime h1 a:hover {
+    background-color: transparent;
+    color: #00B5D8;
+}
+h2 {
+    font-family: "Open Sans", sans-serif;
+}
+main section {
+    text-align: center;
+}
+main section img {
+    box-sizing: border-box;
+}
+header {
+    background-color: #0B1F3B;
+    display: grid;
+    grid-template-columns: 150px auto;
+}
+body {
+    background-color: white;
+    color: #0B1F3B;
+    font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    padding: 0;
+    margin: 0;
+}
+.img-card {
+    border: 4px solid black;
+    transition: transform .5s;
+    box-shadow: 5px 5px 10px #00B5D8;
+    width: 90%;
+    margin-top: 10px;
+}
+footer {
+    background-color: #0B1F3B;
+    color: #A7B0C0;
+    padding: 25px 50px;
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.home_display{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto 35px;
+    align-items: flex-start;
+    text-align: center;
+}
+.home_display section {
+    flex: 0 0 calc((100% - 40px) / 3);
+    box-sizing: border-box;
+}
+.fantasy_img {
+    border: 4px solid black;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    box-sizing: border-box;
+}
+.anime_img {
+    border: 4px solid black;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    box-sizing: border-box;
+}
+.sword h1 {
+    font-family: "Cinzel", serif;
+    color: #6A2DBA;
+}
